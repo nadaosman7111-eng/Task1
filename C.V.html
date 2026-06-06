@@ -105,54 +105,51 @@
             <tbody>
               <tr>
                 <td><label for="first name">First Name </label></td>
-                <td>: <input id="first name"></td>
+                <td>: <input placeholder="your name" name="first name" id="first name"></td>
+               </tr>
+              <br>
+
+              <tr>
+                <td><label for="email">Email Addres </label></td>
+                <td>:<input name="usremail" id="email" type="email"></td>
               </tr>
 
               <br>
 
               <tr>
-                <td><label for="email addres">Email Addres </label></td>
-                <td> : <input id="email addres" type="email"></td>
-              </tr>
-
-              <br>
-
-              <tr>
-                <td><label for="preferred meeting ">Preferred Meeting Date</label></td>
-                <td>: <input id="preferred meeting " type="date"></td>
+                <td><label for="preferredmeeting ">Preferred Meeting Date</label></td>
+                <td>: <input name="Meeting Date" id="preferred meeting " type="date"></td>
               </tr>
               <br>
               <tr>
-                <td><label for="last name">Last Name  </label></td>
-                <td> : <input id="last name" type="text"></td>
+                <td><label for="lastname">Last Name  </label></td>
+                <td> : <input name="last name" id="last name" type="text"></td>
               </tr>
               <br>
 
               <tr>
-                <td><label for="phone number">Phone Number</label></td>
-                <td> : <input id="phone number" type="number"></td>
+                <td><label for="phonenumber">Phone Number</label></td>
+                <td> : <input placeholder="your phone" name="usr number" id="phone number" type="number"></td>
               </tr>
               <br>
 
               <tr>
-                <td><label for="best time">Best Time To contact </label></td>
-                <td> : <input id="best time" type="time"></td>
+                <td><label for="besttime">Best Time To contact </label></td>
+                <td> : <input name="Best Time" id="best time" type="time"></td>
               </tr>
 
             </tbody>
           </table>
-        </form>
-        <form>
+        
           <table>
             <caption>Project Details</caption>
             <tbody>
               <tr>
                 <td>
-                  <label for="Project Tayp">Project Tayp</label>
+                  <label for="ProjectTayp">Project Tayp</label>
                 </td>
                 <td> : * <input id="Project Tayp"></td>
               </tr>
-              <br>
               <td>
                 <label for="Project">Project Descripion : *</label>
               </td>
@@ -160,11 +157,11 @@
                 <textarea id="Project"></textarea>
               </td>
               <td>
-                <label for="how did you">How Did You Hear Me ?</label>
+                <label for="howdidyou">How Did You Hear Me ?</label>
               </td>
               <td>
-                <select placeholder name="how did you hear me" id="how did you">
-                  <optgroup>
+                <select name="how did you hear me" id="how did you">
+                  <optgroup >
                     <option selected disabled hidden>select source</option>
                     <option value="feacbook">feacbook</option>
                     <option value="insgram">insgram</option>
@@ -172,14 +169,13 @@
                   </optgroup>
                 </select>
               </td>
-              
+
 
             </tbody>
           </table>
           <button style="background-color: rgb(22, 92, 243);" type="submit">Send Massage</button>
           <button style="background-color: darksalmon;" type="reset">Clear Form</button>
-          
-        </form>
+          </form>
     </body>
   </head>  
 </html>
